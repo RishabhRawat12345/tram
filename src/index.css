@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@300;400;500;600;700&family=Varela+Round&display=swap');
+
+:root {
+  /* Colors */
+  --c-bg: #FFFFFF;
+  --c-text: #111111;
+  --c-text-light: #555555;
+  --c-mint: #E0F2E9;
+  --c-pink: #FFD6EA;
+  --c-yellow: #FFD166;
+  --c-purple: #9D5BFF;
+  --c-red: #FF7B7B;
+  
+  /* Fonts */
+  --font-body: 'Inter', sans-serif;
+  --font-display: 'Outfit', 'Varela Round', sans-serif;
+
+  /* Spacing */
+  --space-4: 1rem;
+  --space-8: 2rem;
+  --space-16: 4rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--c-bg);
+  color: var(--c-text);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
